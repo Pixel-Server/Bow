@@ -1,0 +1,7 @@
+{
+	"key.category.bowboost.main": "Bow Boost",
+	"key.bowboost.trigger": "Do bow boost",
+	"key.bowboost.cycle_speed": "Cycle speed level (none / I / II)",
+	"key.bowboost.later": "Release later (+1 tick)",
+	"key.bowboost.earlier": "Release earlier (-1 tick)"
+}
